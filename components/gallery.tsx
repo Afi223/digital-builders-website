@@ -8,10 +8,13 @@ export function Gallery() {
   const [selectedImage, setSelectedImage] = useState<number | null>(null)
 
   const images = [
-  {
-    caption: "",
-    src: "/DSC01132.JPG",
-  },
+  { src: "/DSC01132.JPG", caption: "" },
+  { src: "/IMG_3010.jpg", caption: "" },
+  { src: "/IMG_3014.jpg.png", caption: "" },
+  { src: "/IMG_3016.jpg", caption: "" },
+  { src: "/IMG_3018.jpg", caption: "" },
+  { src: "/IMG_3022.jpg", caption: "" },
+  { src: "/IMG_4692.jpg", caption: "" },
 ]
 
 

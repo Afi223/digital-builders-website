@@ -10,7 +10,7 @@ export function Gallery() {
   const images = [
     {
       caption: "",
-      src: "/DSC01132.Jpg",
+      src: "/DSC01132.JPG",
     },
     {
       caption: "",
